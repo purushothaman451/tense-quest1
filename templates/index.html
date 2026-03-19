@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Grammar Quest: Time Portals</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    
+    <div class="game-container">
+        <div class="header">
+            <div class="page">
+                <button id="mute-btn" class="icon-btn">🔊</button>
+            </div>
+            <h1>Grammar Quest</h1>
+            
+            <div class="stats">
+                <div class="stat-box">Level: <span id="level-num">1</span>/6</div>
+                <div class="stat-box">Score: <span id="score">0</span></div>
+            </div>
+        </div>
+
+        <p class="instruction">Drag the sentence to the correct Time Portal!</p>
+        
+        <div id="question-card" class="card" draggable="true">
+             
+            </div>
+        
+        
+        <div class="portals">
+            <div class="portal present" id="present-zone">
+                <div class="icon"></div>
+                <h2>PRESENT</h2>
+            </div>
+            <div class="portal past" id="past-zone">
+                <div class="icon"></div>
+                <h2>PAST</h2>
+            </div>
+            
+        </div>
+        <div id="feedback-text" class="feedback-msg"></div>
+
+        <div class="controls">
+            <button id="prev-btn" class="nav-btn">Previous</button>
+            <button id="next-btn" class="nav-btn">Next</button>
+        </div>
+    </div>
+
+    <audio id="correct-sound" src="https://assets.mixkit.co/active_storage/sfx/2000/2000-preview.mp3"></audio>
+    <audio id="wrong-sound" src="https://assets.mixkit.co/active_storage/sfx/2013/2013-preview.mp3"></audio>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
